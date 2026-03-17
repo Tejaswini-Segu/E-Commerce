@@ -1,0 +1,21 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="backpack-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#84cc16;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#65a30d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#f3f4f6"/>
+  <!-- Backpack main body -->
+  <path d="M 140 120 L 160 110 L 240 110 L 260 120 L 270 280 L 130 280 Z" fill="url(#backpack-grad)"/>
+  <!-- Front pocket -->
+  <rect x="155" y="150" width="90" height="100" fill="#a3e635" opacity="0.6" rx="4"/>
+  <!-- Straps -->
+  <path d="M 170 115 Q 170 180 180 280" stroke="url(#backpack-grad)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M 230 115 Q 230 180 220 280" stroke="url(#backpack-grad)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Details -->
+  <rect x="160" y="165" width="80" height="2" fill="#4d7c0f" opacity="0.5"/>
+  <rect x="160" y="190" width="80" height="2" fill="#4d7c0f" opacity="0.5"/>
+  <rect x="160" y="215" width="80" height="2" fill="#4d7c0f" opacity="0.5"/>
+  <text x="200" y="360" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle" font-family="Arial">Canvas Backpack</text>
+</svg>

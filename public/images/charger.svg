@@ -1,0 +1,19 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="charger-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e3a8a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#f3f4f6"/>
+  <!-- Charger pad -->
+  <rect x="100" y="130" width="200" height="150" fill="url(#charger-grad)" rx="15"/>
+  <!-- Charging circle symbol -->
+  <circle cx="200" cy="190" r="45" fill="none" stroke="#fbbf24" stroke-width="4"/>
+  <path d="M 200 170 L 200 210 M 180 190 L 220 190" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <!-- LED lights -->
+  <circle cx="160" cy="270" r="6" fill="#10b981"/>
+  <circle cx="200" cy="270" r="6" fill="#10b981"/>
+  <circle cx="240" cy="270" r="6" fill="#10b981"/>
+  <text x="200" y="360" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle" font-family="Arial">Wireless Charger</text>
+</svg>
