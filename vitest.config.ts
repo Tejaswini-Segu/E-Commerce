@@ -8,6 +8,22 @@ export default defineConfig({
     globals: true,
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.ts'],
+    coverage: {
+      provider: 'v8',
+      reporter: ['text', 'json', 'html', 'lcov'],
+      all: true,
+      include: ['src/**/*.{ts,tsx}'],
+      exclude: [
+        'src/**/*.d.ts',
+        'src/main.tsx',
+        'src/**/*.stories.tsx',
+        'src/test/**',
+      ],
+      lines: 50,
+      functions: 50,
+      branches: 50,
+      statements: 50,
+    },
   },
   resolve: {
     alias: {
